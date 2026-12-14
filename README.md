@@ -12,4 +12,4 @@ at Vrije Universiteit Brussel.
 
 ## License
 
-License [Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en).
+License [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
