@@ -268,7 +268,7 @@ The following example is important, but could be omitted on a first read.
     If $\sigma=(12)$ and $\tau=(23)$, then $\sigma\tau=(123)$. Since 
     \begin{align*}
     &(123)\cdot (5,6,7)=(6,7,5),\\
-    &(12)\cdot ((23)\cdot (5,6,7))=(1,2)\cdot (5,7,6)=(7,5,6),
+    &(12)\cdot ((23)\cdot (5,6,7))=(12)\cdot (5,7,6)=(7,5,6),
     \end{align*}
     this does not define an action. If we compute 
     \begin{align*}
@@ -320,7 +320,7 @@ The following example is also important:
     Restricting the action, we see that 
     $\Sym_n$ acts on the set 
     \[
-    \{\lambda_1X_1+\cdots\lambda_nX_n:\lambda_1,\dots,\lambda_n\in\R\}.
+    \{\lambda_1X_1+\cdots+\lambda_nX_n:\lambda_1,\dots,\lambda_n\in\R\}.
     \]
     Then 
     \begin{align*}
@@ -519,8 +519,8 @@ Thus $G\cdot x\simeq G/G_x$ as $G$-sets.
 \begin{example}
 \label{xca:counting_conjugates}
     Let $H$ be a subgroup of $G$ and $X$ the set of subsets of $G$. Let $G$ act on 
-    $X$ by conjugation, that is $S\in X$. Then
-        $g\cdot S=gSg^{-1}$. The orbit of $H$ 
+    $X$ by conjugation, that is, 
+        $g\cdot S=gSg^{-1}$ for $S\in X$. The orbit of $H$ 
         is 
         \[
         G\cdot H=\{g\cdot H:g\in G\}=\{gHg^{-1}:g\in G\},

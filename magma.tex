@@ -7,7 +7,7 @@
 
 \subsection*{Multiplication tables}
 
-This is a naive Magma code that produces the table 
+This is naive Magma code that produces the table 
 shown on page~\pageref{multiplication_table}:
 \begin{lstlisting}
 > s := {0,1,2,3};
@@ -29,7 +29,7 @@ for> end for;
 
 In our calculations with permutations, we have adopted the right-to-left
 convention, aligning with the rest of the course, where we consider groups
-acting on the left on sets (see~\pageref{convention:right-to-left}).  However,
+acting on the left on sets (see page~\pageref{convention:right-to-left}).  However,
 some people prefer the left-to-right convention, which corresponds to the way
 English is read (and to groups acting on the right). This is the convention
 used by Magma:
@@ -138,7 +138,7 @@ true
 
 In the example, we claimed that 
 this is an example of a group where the set of commutators is not a subgroup. We 
-start creating a function that returns the set of commutators:
+start by creating a function that returns the set of commutators:
 \begin{lstlisting}
 > SetOfCommutators := function(G)
 function> return { (x,y) : x,y in G };
@@ -160,7 +160,7 @@ differs from the set of commutators:
 29
 \end{lstlisting}
 Let us see that no smaller group 
-have the desired property: 
+has the desired property: 
 \begin{lstlisting}
 > { G : G in SmallGroups([1..95]) | not #DerivedSubgroup(G) 
 > eq #SetOfCommutators(G) };
@@ -505,7 +505,7 @@ false
 
 Let us check with Magma that 
 \[
-\langle x,y:x^7=y^3-1,yx=x^2y\rangle\simeq\left\langle 
+\langle x,y:x^7=y^3=1,yx=x^2y\rangle\simeq\left\langle 
 \begin{pmatrix}
     1&1\\
     0&1

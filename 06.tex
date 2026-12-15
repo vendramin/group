@@ -79,7 +79,7 @@ We decompose $H$ as a disjoint union of left cosets of $L$, say
 $H=\bigcup_{i=1}^k x_iL$, where $k=(H:L)$. Note that $LK=K$, as $L\subseteq K$ and $K\subseteq 1K\subseteq LK$.
 Then
 \[
-HK=\bigcup_{i=1}^k x_iLK=\bigcup_{i=1}^k x_iK,
+HK=\bigcup_{i=1}^k x_iLK=\bigcup_{i=1}^k x_iK.
 \]
 This union is disjoint: If, say, $y\in x_1K\cap x_2K$, then 
 $y=x_1a=x_2b$ for some $a,b\in K$. Then $ba^{-1}=x_2^{-1}x_1\in H\cap K=L$. Hence
@@ -130,8 +130,8 @@ KH=\{\id,(12),(23),(132)\}\ne HK.
 \label{exa:anotherHK}
 Let $G=\Sym_3$, $H=\langle (12)\rangle$ and $K=\langle (123)\rangle$.
 Since $K$ is normal in $G$, $HK$ is a subgroup of $G$. By Lagrange's theorem, $|HK|=6$ and hence $G=HK$.
-Each $g\in G$ can be written uniquely as $g=hk$ for some $h\in H$ and $k\in K$ (one can prove this either considering all possible cases or 
-using the fact that $H\cap K=\{\id\}$). It follows that the map 
+Each $g\in G$ can be written uniquely as $g=hk$ for some $h\in H$ and $k\in K$ (one can prove this either by considering all possible cases or 
+by using the fact that $H\cap K=\{\id\}$). It follows that the map 
 \[
 H\times K\to G,\quad
 (h,k)\mapsto hk,
@@ -167,7 +167,7 @@ then $f(1)=1$. Why?
 \index{Homomorphism!bijective}
 \index{Monomorphism|see{Homomorphism, injective}}
 \index{Epimorphism|see{Homomorphism, surjective}} 
-\index{Isomorphism|see{Homomorphism, bijective}}.
+\index{Isomorphism|see{Homomorphism, bijective}}
 If a group homomorphism is injective, it will be called
 a \emph{monomorphism}. If it is surjective, 
 an \emph{epimorphism}. If it is bijective, 
@@ -288,7 +288,7 @@ is a group homomorphism such that
 1&b\\
 0&1
 \end{pmatrix}
-:b\in R\right\}.
+:b\in\R\right\}.
 \]
 Show that $g\colon\Aff(\R)\to\R$, $\begin{pmatrix}a&b\\0&1\end{pmatrix}\mapsto b$,
 is not a group homomorphism.
@@ -519,7 +519,7 @@ If
 $n=|f(1)|$, then 
 $n$ divides $8$, that is $n\in\{1,2,4,8\}$. Since $f(1)\in\Z/10$ and
 $f$ is non-trivial,
-$n=2$. Thus $f(1)=5$ and $f$ is univocally determined. 
+$n=2$. Thus $f(1)=5$ and $f$ is uniquely determined. 
 This means that 
 $f(k)=5k$ for $k\in\{0,1,\dots,7\}$. Conversely, the map 
 $f(k)=5k$ is well-defined, additive and non-zero. 
